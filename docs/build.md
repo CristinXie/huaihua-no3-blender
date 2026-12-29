@@ -2,14 +2,20 @@
 
 [项目首页](../README.md) · [编辑与漫游](guide.md) · [机位目录](cameras.md)
 
-**想直接编辑模型**，请在 [Releases](https://github.com/CristinXie/huaihua-no3-blender/releases/tag/v1.0.0) 下载 `HH3-Edition-Photos.blend`。这个独立的工程可以离线打开，大小为 241,391,766 字节。以下命令适用于希望校验、批量处理或修改生成方式的用户。
+**想直接编辑模型**，请[直接下载 HH3-Edition-Photos.blend](https://media.githubusercontent.com/media/CristinXie/huaihua-no3-blender/models/v1.0.0/HH3-Edition-Photos.blend)。这个独立的工程可以离线打开，大小为 241,391,766 字节。以下命令适用于希望校验、批量处理或修改生成方式的用户。
 
 ## 检查发布文件
 
-将 `SHA256SUMS` 和 `HH3-Edition-Photos.blend` 放到同一文件夹并切换到该目录。在 Linux 上运行 `sha256sum -c SHA256SUMS`，在 macOS 上运行 `shasum -a 256 -c SHA256SUMS`。Windows 用户可以运行 `Get-FileHash .\HH3-Edition-Photos.blend -Algorithm SHA256`，对照下方的值。
+将 [SHA256SUMS](https://raw.githubusercontent.com/CristinXie/huaihua-no3-blender/models/v1.0.0/SHA256SUMS) 和 `HH3-Edition-Photos.blend` 放到同一文件夹并切换到该目录。在 Linux 上运行 `sha256sum -c SHA256SUMS`，在 macOS 上运行 `shasum -a 256 -c SHA256SUMS`。Windows 用户可以运行 `Get-FileHash .\HH3-Edition-Photos.blend -Algorithm SHA256`，对照下方的值。
 
 ```text
 2f223c2ffba63d2c8f928614721cae25a58eff24da1ad4280d3f097d98dfacaa
+```
+
+也可用 [Git LFS](https://git-lfs.com/) 克隆 [models 分支](https://github.com/CristinXie/huaihua-no3-blender/tree/models)。模型保存在 `v1.0.0/` 子目录。如果得到的文件只有 134 字节，说明下载的是 LFS 指针。在已安装 Git LFS 的克隆目录内运行 `git lfs pull` 或使用上面的直接下载链接。
+
+```sh
+git clone --depth 1 --single-branch --branch models https://github.com/CristinXie/huaihua-no3-blender.git hh3-models
 ```
 
 ## 离线生成

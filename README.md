@@ -2,7 +2,7 @@
 
 湖南省怀化市第三中学迎丰中路校区 ｜ Huaihua No. 3 High School, Hunan, China
 
-**[下载可编辑的 Blender 工程 · 241.4 MB](https://github.com/CristinXie/huaihua-no3-blender/releases/download/v1.0.0/HH3-Edition-Photos.blend)**　·　[在线画廊](docs/gallery.md)　·　[全部机位](docs/cameras.md)　·　[从源码构建](docs/build.md)
+**[下载可编辑的 Blender 工程 · 241.4 MB](https://media.githubusercontent.com/media/CristinXie/huaihua-no3-blender/models/v1.0.0/HH3-Edition-Photos.blend)**　·　[在线画廊](docs/gallery.md)　·　[全部机位](docs/cameras.md)　·　[从源码构建](docs/build.md)
 
 [![晚自习时的主教学楼，广场倒映着门厅与走廊的灯光](previews/HH3-a60.png)](previews/HH3-a60.png)
 
@@ -12,7 +12,7 @@
 
 ## 第一次打开
 
-1. 从 [v1.0.0 发布页](https://github.com/CristinXie/huaihua-no3-blender/releases/tag/v1.0.0) 下载 **`HH3-Edition-Photos.blend`**。只看模型时下载这一个文件即可。GitHub 的 `Code → Download ZIP` 是生成脚本、字体、数据和预览图。
+1. 点击上方链接下载 **`HH3-Edition-Photos.blend`**。这是 [v1.0.0](https://github.com/CristinXie/huaihua-no3-blender/releases/tag/v1.0.0) 的完整模型，由 [models 分支](https://github.com/CristinXie/huaihua-no3-blender/tree/models) 通过 Git LFS 保存。直接下载不需要 Git。主分支的 `Code → Download ZIP` 包含生成脚本、字体、数据和预览图。
 2. 用 [Blender 4.3.2](https://download.blender.org/release/Blender4.3/) 打开。默认是场景 08 第 4 帧，从五道蓝跑道望向西楼。工程已打包预览图，文字已转成网格，无需安装插件、字体或启用脚本自动运行。
 3. 切换到顶部 **实景预览** 工作区，从图像下拉列表选图，鼠标移到图片上按 `Home` 适应窗口。回到 **Layout**，在右上角选场景，在时间轴输入帧号。数字小键盘 `0` 切换相机，`F12` 渲染，空格播放或暂停。
 
@@ -59,4 +59,4 @@
 - **Python 脚本**使用 [GPL-3.0-or-later](LICENSES/GPL-3.0-or-later.txt)。[构建说明](docs/build.md)包括离线复建、文件检查和命令行渲染。
 - 字体及教学用地理数据各有来源和条款。请参阅[署名示例和第三方说明](NOTICE.md)。欢迎[提交改进](CONTRIBUTING.md)。
 
-An unofficial, editable recreation of the Yingfeng Middle Road campus. [Download the standalone Blender file](https://github.com/CristinXie/huaihua-no3-blender/releases/download/v1.0.0/HH3-Edition-Photos.blend) or [browse the rendered views](docs/gallery.md). The artwork is shared under CC BY-SA 4.0 and the Python scripts under GPL-3.0-or-later.
+An unofficial, editable recreation of the Yingfeng Middle Road campus. [Download the standalone Blender file](https://media.githubusercontent.com/media/CristinXie/huaihua-no3-blender/models/v1.0.0/HH3-Edition-Photos.blend) or [browse the rendered views](docs/gallery.md). The artwork is shared under CC BY-SA 4.0 and the Python scripts under GPL-3.0-or-later.

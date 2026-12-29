@@ -1,6 +1,6 @@
 # 校园画廊
 
-[回到项目](../README.md) · [下载 Blender 文件](https://github.com/CristinXie/huaihua-no3-blender/releases/download/v1.0.0/HH3-Edition-Photos.blend) · [机位索引](cameras.md)
+[回到项目](../README.md) · [下载 Blender 文件](https://media.githubusercontent.com/media/CristinXie/huaihua-no3-blender/models/v1.0.0/HH3-Edition-Photos.blend) · [机位索引](cameras.md)
 
 点图片打开原尺寸。00–19 与工程的「实景预览」下拉列表一致。每张图都由 Blender Cycles 渲染，可以按所列场景和帧号回到同一视角。
 
