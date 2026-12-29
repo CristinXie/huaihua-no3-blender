@@ -1,0 +1,17 @@
+[
+  {
+    "name": "srtm.gz",
+    "source": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N27/N27E109.hgt.gz",
+    "sha256": "56144b9a6f3e159d7679bda30839ad7508bb1d45c6e9cfd9da7864929c911daa"
+  },
+  {
+    "name": "srtm2.gz",
+    "source": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N27/N27E110.hgt.gz",
+    "sha256": "ef803eb34b2ca628b7c7835c2965feca11493a7b4b4fe26c2fd10df5a830af51"
+  },
+  {
+    "name": "ne_lands.json",
+    "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_land.geojson",
+    "sha256": "9e0729ee253ca7d7a5c4ae9395fb1902264c5377c52e224d13dd85010e2835d9"
+  }
+]

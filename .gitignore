@@ -1,0 +1,15 @@
+*.blend
+*.blend[0-9]*
+*.blend@
+*.blend.gz
+/build/
+/renders/
+/dist/
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
+
+/model/cache/
+/curves-new.json
